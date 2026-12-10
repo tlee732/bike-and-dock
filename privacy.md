@@ -7,7 +7,7 @@ permalink: /privacy/
 
 *Effective December 2026*
 
-Bike & Dock is a bike share trip planner for New York, Chicago, the San Francisco Bay Area, Washington DC and Boston. It has no accounts, no ads and no analytics. This policy explains what information the app uses and where it goes.
+Bike & Dock is a bike share trip planner for New York, Chicago, the San Francisco Bay Area, Washington DC and Boston. It has no accounts and no ads, and we run no analytics of our own. This policy explains what information the app uses and where it goes.
 
 ## Information the app uses
 
@@ -24,6 +24,7 @@ Bike & Dock is a bike share trip planner for New York, Chicago, the San Francisc
 We don't run servers and don't receive any of your information. To work, the app contacts these services directly from your phone:
 
 - **Google Maps Platform** (maps, place search and routes). To show the map, find places and plan routes, the app sends Google your location, the places you're travelling between and your search text. Google handles this under the [Google Privacy Policy](https://policies.google.com/privacy).
+- **Google Maps SDK** (the map inside the app). Google's map code also sends Google diagnostic and usage information, such as crash reports, performance data and how the map is used, along with an identifier for your device, which Google uses to run and improve its service. This also falls under the Google Privacy Policy. We don't receive any of it.
 - **The bike share system's public data feed** (station locations, bikes and open docks). The app downloads public station data; it doesn't send your location or any personal information.
 - **Lyft and bike share apps.** When you tap *Scan to unlock*, the app opens the Lyft app or your city's bike share app. What you do there is covered by that app's own privacy policy.
 
@@ -31,7 +32,7 @@ As with any internet request, these services can see your device's IP address.
 
 ## What we don't do
 
-- We don't collect, store or sell your personal information.
+- We don't receive, store or sell your personal information.
 - We don't track you across apps or websites, and the app shows no ads.
 - We don't use your information for anything other than running the app's features.
 
