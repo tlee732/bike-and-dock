@@ -4,9 +4,17 @@ title: Bike & Dock
 
 # Bike & Dock
 
-Bike & Dock plans a whole bike share trip in New York City: the walk to a bike, the ride, and the walk from the dock. It shows live counts of bikes and open docks, guides you with the next turn on your lock screen, and moves your drop-off if your station fills up while you ride.
+Bike & Dock plans a whole bike share trip: the walk to a bike, the ride, and the walk from the dock. It shows live counts of bikes and open docks, guides you with the next turn on your lock screen, and moves your drop-off if your station fills up while you ride.
 
-Bike & Dock is an independent app. It isn't affiliated with or endorsed by Citi Bike, Lyft or Citigroup.
+It works in:
+
+- **New York City** (Citi Bike)
+- **Chicago** (Divvy)
+- **San Francisco Bay Area** (Bay Wheels)
+- **Washington DC** (Capital Bikeshare)
+- **Boston** (Bluebikes)
+
+Bike & Dock is an independent app. It isn't affiliated with or endorsed by Lyft, Citi Bike, Divvy, Bay Wheels, Capital Bikeshare, Bluebikes or their sponsors.
 
 ## Support
 
@@ -15,10 +23,13 @@ Bike & Dock is an independent app. It isn't affiliated with or endorsed by Citi 
 ## Common questions
 
 **How do I unlock a bike?**
-Tap *Scan to unlock*. Bike & Dock opens the Lyft or Citi Bike app, where you scan the dock. You need one of those apps and a bike share account to ride.
+Tap *Scan to unlock*. Bike & Dock opens the Lyft app or your city's bike share app, where you scan the dock. You need one of those apps and a bike share account to ride.
 
 **The map is empty.**
-Bike & Dock works with New York City's bike share network. If you're outside the area, search for a New York destination to see stations.
+Bike & Dock works in the five areas above and picks the city you're in. Outside them, it shows the city you were last in (New York the first time), and switches when you arrive in another one.
+
+**Some stations are missing.**
+Stations that haven't reported to the bike share system's feed recently are hidden, because their counts can't be trusted.
 
 **A station showed bikes or docks that weren't there.**
 Counts come from the bike share system's public feed and can be a minute or two old. If your drop-off fills up while you ride, the app finds the nearest station with room.

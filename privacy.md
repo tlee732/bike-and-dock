@@ -7,7 +7,7 @@ permalink: /privacy/
 
 *Effective December 2026*
 
-Bike & Dock is a bike share trip planner for New York City. It has no accounts, no ads and no analytics. This policy explains what information the app uses and where it goes.
+Bike & Dock is a bike share trip planner for New York, Chicago, the San Francisco Bay Area, Washington DC and Boston. It has no accounts, no ads and no analytics. This policy explains what information the app uses and where it goes.
 
 ## Information the app uses
 
@@ -25,7 +25,7 @@ We don't run servers and don't receive any of your information. To work, the app
 
 - **Google Maps Platform** (maps, place search and routes). To show the map, find places and plan routes, the app sends Google your location, the places you're travelling between and your search text. Google handles this under the [Google Privacy Policy](https://policies.google.com/privacy).
 - **The bike share system's public data feed** (station locations, bikes and open docks). The app downloads public station data; it doesn't send your location or any personal information.
-- **Lyft or Citi Bike apps.** When you tap *Scan to unlock*, the app opens the Lyft or Citi Bike app. What you do there is covered by that app's own privacy policy.
+- **Lyft and bike share apps.** When you tap *Scan to unlock*, the app opens the Lyft app or your city's bike share app. What you do there is covered by that app's own privacy policy.
 
 As with any internet request, these services can see your device's IP address.
 
